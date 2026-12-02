@@ -1,0 +1,433 @@
+{
+  "app_rules" : {
+
+  },
+  "float_automatically" : true,
+  "float_rules" : [
+
+  ],
+  "focus_wrap" : "all_screens",
+  "format" : 29,
+  "ignore_rules" : [
+
+  ],
+  "layers" : [
+    {
+      "bindings" : [
+        {
+          "combo" : "control+option+left",
+          "kind" : "navigation",
+          "label" : "Focus window to the left",
+          "lua" : "KiwiDesk.focus(\"left\")"
+        },
+        {
+          "combo" : "control+option+down",
+          "kind" : "navigation",
+          "label" : "Focus window below",
+          "lua" : "KiwiDesk.focus(\"down\")"
+        },
+        {
+          "combo" : "control+option+up",
+          "kind" : "navigation",
+          "label" : "Focus window above",
+          "lua" : "KiwiDesk.focus(\"up\")"
+        },
+        {
+          "combo" : "control+option+right",
+          "kind" : "navigation",
+          "label" : "Focus window to the right",
+          "lua" : "KiwiDesk.focus(\"right\")"
+        },
+        {
+          "combo" : "control+option+1",
+          "kind" : "navigation",
+          "label" : "Go to Space 1",
+          "lua" : "KiwiDesk.focus_space(\"1\")"
+        },
+        {
+          "combo" : "control+option+2",
+          "kind" : "navigation",
+          "label" : "Go to Space 2",
+          "lua" : "KiwiDesk.focus_space(\"2\")"
+        },
+        {
+          "combo" : "control+option+3",
+          "kind" : "navigation",
+          "label" : "Go to Space 3",
+          "lua" : "KiwiDesk.focus_space(\"3\")"
+        },
+        {
+          "combo" : "control+option+shift+left",
+          "kind" : "navigation",
+          "label" : "Swap with window to the left",
+          "lua" : "KiwiDesk.swap(\"left\")"
+        },
+        {
+          "combo" : "control+option+shift+down",
+          "kind" : "navigation",
+          "label" : "Swap with window below",
+          "lua" : "KiwiDesk.swap(\"down\")"
+        },
+        {
+          "combo" : "control+option+shift+up",
+          "kind" : "navigation",
+          "label" : "Swap with window above",
+          "lua" : "KiwiDesk.swap(\"up\")"
+        },
+        {
+          "combo" : "control+option+shift+right",
+          "kind" : "navigation",
+          "label" : "Swap with window to the right",
+          "lua" : "KiwiDesk.swap(\"right\")"
+        },
+        {
+          "combo" : "control+option+shift+1",
+          "kind" : "navigation",
+          "label" : "Move to Space 1",
+          "lua" : "KiwiDesk.move_to_space(\"1\")"
+        },
+        {
+          "combo" : "control+option+shift+2",
+          "kind" : "navigation",
+          "label" : "Move to Space 2",
+          "lua" : "KiwiDesk.move_to_space(\"2\")"
+        },
+        {
+          "combo" : "control+option+shift+3",
+          "kind" : "navigation",
+          "label" : "Move to Space 3",
+          "lua" : "KiwiDesk.move_to_space(\"3\")"
+        },
+        {
+          "combo" : "control+option+command+left",
+          "kind" : "navigation",
+          "label" : "Go to previous Space",
+          "lua" : "KiwiDesk.focus_space_previous()"
+        },
+        {
+          "combo" : "control+option+command+right",
+          "kind" : "navigation",
+          "label" : "Go to next Space",
+          "lua" : "KiwiDesk.focus_space_next()"
+        },
+        {
+          "combo" : "control+option+command+1",
+          "kind" : "navigation",
+          "label" : "Move to Space 1 & follow",
+          "lua" : "KiwiDesk.move_to_space_and_follow(\"1\")"
+        },
+        {
+          "combo" : "control+option+command+2",
+          "kind" : "navigation",
+          "label" : "Move to Space 2 & follow",
+          "lua" : "KiwiDesk.move_to_space_and_follow(\"2\")"
+        },
+        {
+          "combo" : "control+option+command+3",
+          "kind" : "navigation",
+          "label" : "Move to Space 3 & follow",
+          "lua" : "KiwiDesk.move_to_space_and_follow(\"3\")"
+        },
+        {
+          "combo" : "option+command+tab",
+          "kind" : "navigation",
+          "label" : "Go back in Space history",
+          "lua" : "KiwiDesk.focus_space_back()"
+        },
+        {
+          "combo" : "shift+option+command+tab",
+          "kind" : "navigation",
+          "label" : "Go forward in Space history",
+          "lua" : "KiwiDesk.focus_space_forward()"
+        },
+        {
+          "combo" : "option+command+2",
+          "kind" : "navigation",
+          "label" : "Grow width",
+          "lua" : "KiwiDesk.resize(\"x\", 50)"
+        },
+        {
+          "combo" : "option+command+1",
+          "kind" : "navigation",
+          "label" : "Shrink width",
+          "lua" : "KiwiDesk.resize(\"x\", -50)"
+        },
+        {
+          "combo" : "option+command+5",
+          "kind" : "navigation",
+          "label" : "Grow height",
+          "lua" : "KiwiDesk.resize(\"y\", 50)"
+        },
+        {
+          "combo" : "option+command+4",
+          "kind" : "navigation",
+          "label" : "Shrink height",
+          "lua" : "KiwiDesk.resize(\"y\", -50)"
+        },
+        {
+          "combo" : "control+option+f",
+          "kind" : "navigation",
+          "label" : "Toggle floating",
+          "lua" : "KiwiDesk.toggle_floating()"
+        },
+        {
+          "combo" : "control+option+s",
+          "kind" : "navigation",
+          "label" : "Toggle sticky",
+          "lua" : "KiwiDesk.toggle_sticky()"
+        },
+        {
+          "combo" : "control+option+p",
+          "kind" : "navigation",
+          "label" : "Pocket or take out",
+          "lua" : "KiwiDesk.pocket()"
+        },
+        {
+          "combo" : "control+option+shift+p",
+          "kind" : "navigation",
+          "label" : "Toggle Pocket",
+          "lua" : "KiwiDesk.toggle_pocket_window()"
+        },
+        {
+          "combo" : "control+option+command+p",
+          "kind" : "navigation",
+          "label" : "Open or close the Pocket's list",
+          "lua" : "pocket.toggle_list()"
+        },
+        {
+          "combo" : "control+option+c",
+          "kind" : "navigation",
+          "label" : "Next layout",
+          "lua" : "KiwiDesk.cycle_mode()"
+        },
+        {
+          "combo" : "control+option+shift+c",
+          "kind" : "navigation",
+          "label" : "Previous layout",
+          "lua" : "KiwiDesk.cycle_mode(\"prev\")"
+        },
+        {
+          "combo" : "control+option+l",
+          "kind" : "navigation",
+          "label" : "Show view picker",
+          "lua" : "kiwihub.show(\"view\")"
+        },
+        {
+          "combo" : "control+option+j",
+          "kind" : "navigation",
+          "label" : "Jump to window",
+          "lua" : "kiwihub.show(\"windows\")"
+        },
+        {
+          "combo" : "option+tab",
+          "kind" : "navigation",
+          "label" : "Show window switcher for last app",
+          "lua" : "kiwihub.show_last_app()"
+        },
+        {
+          "combo" : "control+option+o",
+          "kind" : "navigation",
+          "label" : "Show Desktop overview",
+          "lua" : "kiwihub.show(\"desktops\")"
+        },
+        {
+          "combo" : "control+option+v",
+          "kind" : "navigation",
+          "label" : "Toggle KiwiVision",
+          "lua" : "kiwivision.toggle()"
+        },
+        {
+          "combo" : "control+option+shift+l",
+          "kind" : "navigation",
+          "label" : "Show look picker",
+          "lua" : "look.show_picker()"
+        },
+        {
+          "combo" : "control+option+r",
+          "kind" : "navigation",
+          "label" : "Reset sizes in this Space",
+          "lua" : "KiwiDesk.reset_layout_sizing()"
+        },
+        {
+          "combo" : "control+option+z",
+          "kind" : "navigation",
+          "label" : "Undo layout change",
+          "lua" : "KiwiDesk.undo_layout()"
+        },
+        {
+          "combo" : "control+option+shift+z",
+          "kind" : "navigation",
+          "label" : "Redo layout change",
+          "lua" : "KiwiDesk.redo_layout()"
+        },
+        {
+          "combo" : "control+option+m",
+          "kind" : "navigation",
+          "label" : "Maximize",
+          "lua" : "KiwiDesk.toggle_maximized()"
+        },
+        {
+          "combo" : "control+option+shift+m",
+          "kind" : "navigation",
+          "label" : "Maximize Height",
+          "lua" : "KiwiDesk.toggle_maximized(\"height\")"
+        },
+        {
+          "combo" : "control+option+command+m",
+          "kind" : "navigation",
+          "label" : "Maximize Width",
+          "lua" : "KiwiDesk.toggle_maximized(\"width\")"
+        },
+        {
+          "combo" : "control+option+t",
+          "kind" : "navigation",
+          "label" : "Tiling Off for This Space",
+          "lua" : "KiwiDesk.toggle_tiling()"
+        },
+        {
+          "combo" : "control+option+g",
+          "kind" : "navigation",
+          "label" : "Show or hide the Space Bar",
+          "lua" : "space_bar.toggle_reveal()"
+        },
+        {
+          "combo" : "control+option+h",
+          "kind" : "navigation",
+          "label" : "Show or hide the App Bar",
+          "lua" : "app_bar.toggle_reveal()"
+        },
+        {
+          "combo" : "control+option+k",
+          "kind" : "navigation",
+          "label" : "Show shortcuts panel",
+          "lua" : "kiwihub.show(\"shortcuts\")"
+        },
+        {
+          "combo" : "control+option+comma",
+          "kind" : "navigation",
+          "label" : "Open Settings",
+          "lua" : "KiwiDesk.open_settings()"
+        },
+        {
+          "combo" : "control+option+shift+command+1",
+          "kind" : "navigation",
+          "label" : "Go to Desktop 1",
+          "lua" : "KiwiDesk.focus_desktop(1)"
+        },
+        {
+          "combo" : "control+option+shift+command+2",
+          "kind" : "navigation",
+          "label" : "Go to Desktop 2",
+          "lua" : "KiwiDesk.focus_desktop(2)"
+        }
+      ],
+      "name" : "default"
+    }
+  ],
+  "look" : {
+    "colors" : {
+      "border.focused_color" : "#FFFFFF",
+      "border.unfocused_color" : "#8E8E93E6",
+      "floating.color" : "",
+      "kiwishelf.active_item_color" : "#FFFFFF",
+      "kiwishelf.border_color" : "#E5E5EA59",
+      "kiwishelf.fill_color" : "#3A3A3CB3",
+      "kiwishelf.group_badge_color" : "#8E8E93",
+      "kiwishelf.group_badge_text_color" : "#000000",
+      "kiwishelf.handle_color" : "#FFFFFF",
+      "kiwishelf.highlight_color" : "#FFFFFF",
+      "kiwishelf.hover_fill_color" : "#FFFFFF40",
+      "kiwishelf.hover_item_color" : "#000000",
+      "kiwishelf.item_color" : "#E5E5EA",
+      "pocket.color" : "#FFD60A",
+      "space_bar.focused_highlight_color" : "",
+      "space_bar.focused_item_color" : "#FFD60A",
+      "sticky.color" : ""
+    },
+    "style" : {
+      "animations.on_expand" : true,
+      "animations.on_peek" : true,
+      "animations.on_relayout" : true,
+      "animations.on_reveal" : true,
+      "animations.on_scrolling" : true,
+      "animations.on_state_change" : true,
+      "animations.on_window_resize" : true,
+      "animations.on_window_swap" : true,
+      "app_bar.active_indicator" : "edge_mark",
+      "app_bar.edge" : "top",
+      "border.corner_style" : "square",
+      "border.glow" : false,
+      "border.glow_size" : 0,
+      "border.sheen" : 0,
+      "border.width" : 2,
+      "gap.global" : {
+        "inner" : {
+          "horizontal" : 4,
+          "vertical" : 4
+        },
+        "outer" : {
+          "bottom" : 4,
+          "left" : 4,
+          "right" : 4,
+          "top" : 4
+        }
+      },
+      "kiwishelf.alignment" : "center",
+      "kiwishelf.background_fit" : "full",
+      "kiwishelf.background_style" : "boxed",
+      "kiwishelf.border" : false,
+      "kiwishelf.border_width" : 1,
+      "kiwishelf.corner_roundness" : 0,
+      "kiwishelf.dim_factor" : 0.4,
+      "kiwishelf.fill_fade" : 100,
+      "kiwishelf.font_family" : "System Monospaced",
+      "kiwishelf.font_size" : 0,
+      "kiwishelf.font_weight" : 500,
+      "kiwishelf.glyph_size" : 0,
+      "kiwishelf.handle_thickness" : 4,
+      "kiwishelf.highlight_width" : 2,
+      "kiwishelf.icon_source" : "app_image",
+      "kiwishelf.inner_margin" : 0,
+      "kiwishelf.item_gap" : 6,
+      "kiwishelf.liquid_glass" : false,
+      "kiwishelf.order" : "spaces_first",
+      "kiwishelf.outer_margin" : 0,
+      "kiwishelf.pocket_edge" : "top",
+      "kiwishelf.pocket_position" : 82,
+      "kiwishelf.reading_contrast" : 2.2,
+      "kiwishelf.thickness" : 28,
+      "kiwishelf.tint_hub_and_plates" : true,
+      "space_bar.active_dim_factor" : 0.6,
+      "space_bar.active_indicator" : "edge_mark",
+      "space_bar.edge" : "top",
+      "space_bar.glyph_gap" : 0
+    }
+  },
+  "mode_cycle" : [
+    "bsp",
+    "scrolling",
+    "floating"
+  ],
+  "scroll_gesture" : {
+    "long_swipes" : true,
+    "natural_scrolling" : {
+      "mouse" : "system",
+      "trackpad" : "system"
+    },
+    "step_length" : 8
+  },
+  "shortcut_base" : "control+option",
+  "shortcut_offer" : {
+    "desktop" : 2,
+    "generation" : 16
+  },
+  "space_history" : "per_screen",
+  "spaces" : [
+    "1",
+    "2",
+    "3"
+  ],
+  "tile_rules" : [
+
+  ]
+}
